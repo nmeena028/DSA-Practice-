@@ -1,4 +1,4 @@
-public class removeDuplicate {
+public class LeetCode {
     public static void main(String[] args) {
         int[] arr = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10};
         int n = arr.length;
@@ -38,5 +38,17 @@ public class removeDuplicate {
           }
         }
         return j;
+    }
+
+
+    public static int[] twoSum(int[] num, int target) {
+        for(int i =0; i<num.length; i++){
+            for(int j=i+1; j<num.length; j++){
+                if(num[i]+num[j] == target){
+                    return new int[]{i,j};
+                }
+            }
+        }
+        return new int[]{0,0};   
     }
 }
